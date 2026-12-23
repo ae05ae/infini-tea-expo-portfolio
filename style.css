@@ -9,3 +9,6 @@
 
 #home, main > .section{scroll-margin-top:92px}@media(max-width:760px){#home,main>.section{scroll-margin-top:138px}}
 
+
+html{scroll-padding-top:92px}@media(max-width:760px){html{scroll-padding-top:138px}}
+
