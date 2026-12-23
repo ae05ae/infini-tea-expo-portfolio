@@ -6,3 +6,6 @@
 
 .pixel-stats span:last-child{display:inline-block;width:56px;text-align:center}
 
+
+#home, main > .section{scroll-margin-top:92px}@media(max-width:760px){#home,main>.section{scroll-margin-top:138px}}
+
